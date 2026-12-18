@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "apex": "uberpeoplesearch.com",
+  "displayName": "Uberpeoplesearch Solutions",
+  "tagline": "Marketing and business services",
+  "websiteUrl": "https://uberpeoplesearch.com/",
+  "privacyUrl": "https://uberpeoplesearch.com/privacy-policy",
+  "logoUrl": "https://uberpeoplesearch.com/favicon.png",
+  "faviconUrl": "https://uberpeoplesearch.com/favicon.png",
+  "theme": {
+    "ink": "#0f172a",
+    "brand": "#2563eb",
+    "sky": "#f1f5f9",
+    "text": "#334155",
+    "muted": "#64748b",
+    "line": "#e2e8f0",
+    "gradient": "linear-gradient(135deg,#1e293b,#2563eb)",
+    "pageBackground": "linear-gradient(180deg,#f8fafc,#ffffff 80%)"
+  },
+  "updatedAt": "2026-12-18T00:00:00Z"
+}
